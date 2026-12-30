@@ -4,7 +4,7 @@ import { ArrowRight, BusFront, CarFront, Clock3, Footprints, LocateFixed, MapPin
 import 'leaflet/dist/leaflet.css'
 import './style.css'
 
-const API = `${window.location.protocol}//${window.location.hostname}:8000/api`
+const API = '/api'
 const colors = { walk:'#45856f', auto:'#ce623d', bus:'#3064d4', mixed:'#8b5bc0' }
 const icons = { walk:Footprints, auto:CarFront, bus:BusFront, mixed:Navigation }
 const languageNames = { en:'English', hi:'हिन्दी', mr:'मराठी' }
