@@ -1,0 +1,336 @@
+{
+  "city": "Chhatrapati Sambhajinagar",
+  "places": [
+    {
+      "id": "railway",
+      "name": "Railway Station",
+      "short": "Railway Station",
+      "lat": 19.8598,
+      "lon": 75.3114,
+      "kind": "Transit hub",
+      "coordinate_source": "OpenStreetMap station feature"
+    },
+    {
+      "id": "cidco",
+      "name": "CIDCO Bus Stand",
+      "short": "CIDCO",
+      "lat": 19.87545,
+      "lon": 75.36708,
+      "kind": "Transit hub",
+      "coordinate_source": "OpenStreetMap bus station feature"
+    },
+    {
+      "id": "cbs",
+      "name": "Central Bus Stand (CBS)",
+      "short": "CBS",
+      "lat": 19.88099,
+      "lon": 75.31671,
+      "kind": "Transit hub",
+      "coordinate_source": "OpenStreetMap bus station feature"
+    },
+    {
+      "id": "kranti",
+      "name": "Kranti Chowk Statue",
+      "short": "Kranti Chowk",
+      "lat": 19.873623,
+      "lon": 75.328644,
+      "kind": "Landmark",
+      "coordinate_source": "Geotagged photo at the statue; checked against the city junction coordinate"
+    },
+    {
+      "id": "sevenhills",
+      "name": "Seven Hills Signal",
+      "short": "Seven Hills",
+      "lat": 19.874772,
+      "lon": 75.352362,
+      "kind": "Landmark",
+      "coordinate_source": "Aurangabad Smart City / CSMC EOI coordinate list"
+    },
+    {
+      "id": "gulmandi",
+      "name": "Gulmandi",
+      "short": "Gulmandi",
+      "lat": 19.885487,
+      "lon": 75.330063,
+      "kind": "Landmark",
+      "coordinate_source": "Aurangabad Smart City / CSMC EOI coordinate list"
+    },
+    {
+      "id": "shahgunj",
+      "name": "Shahgunj Bus Station",
+      "short": "Shahgunj",
+      "lat": 19.8865655,
+      "lon": 75.3374696,
+      "kind": "Transit hub",
+      "coordinate_source": "Mapped Shahgunj bus station"
+    },
+    {
+      "id": "university",
+      "name": "Dr. Babasaheb Ambedkar Marathwada University",
+      "short": "University",
+      "lat": 19.9049667,
+      "lon": 75.3121167,
+      "kind": "Education",
+      "coordinate_source": "University campus location"
+    },
+    {
+      "id": "aurangpura",
+      "name": "Aurangpura",
+      "short": "Aurangpura",
+      "lat": 19.8828477,
+      "lon": 75.3262745,
+      "kind": "Landmark",
+      "coordinate_source": "Locality map coordinate; consistent with the city stop coordinate list"
+    },
+    {
+      "id": "harsul",
+      "name": "Harsul T Point",
+      "short": "Harsul T Point",
+      "lat": 19.91458,
+      "lon": 75.35187,
+      "kind": "Landmark",
+      "coordinate_source": "OpenStreetMap Harsul T-Point bus stop"
+    },
+    {
+      "id": "airport",
+      "name": "Chikkalthana Airport",
+      "short": "Airport",
+      "lat": 19.86278,
+      "lon": 75.39806,
+      "kind": "Airport",
+      "coordinate_source": "Airport aerodrome reference coordinate"
+    },
+    {
+      "id": "paithangate",
+      "name": "Paithan Gate",
+      "short": "Paithan Gate",
+      "lat": 19.88106,
+      "lon": 75.32939,
+      "kind": "Landmark",
+      "coordinate_source": "Aurangabad Smart City / CSMC EOI coordinate list"
+    },
+    {
+      "id": "chikalthana",
+      "name": "Chikalthana Bus Stop (near PVR Talkies)",
+      "short": "Chikalthana",
+      "lat": 19.8735314,
+      "lon": 75.3760644,
+      "kind": "Transit hub",
+      "coordinate_source": "Mapped PVR Talkies/Chikalthana bus stop; approximate published Route 23 endpoint"
+    },
+    {
+      "id": "highcourt",
+      "name": "High Court Main Gate",
+      "short": "High Court",
+      "lat": 19.87487,
+      "lon": 75.358258,
+      "kind": "Transit hub",
+      "coordinate_source": "Aurangabad Smart City/CSMC EOI location coordinate; approximate Route 15 endpoint"
+    },
+    {
+      "id": "bajajnagar",
+      "name": "Bajajnagar",
+      "short": "Bajajnagar",
+      "lat": 19.84229,
+      "lon": 75.24303,
+      "kind": "Transit hub",
+      "coordinate_source": "OpenStreetMap locality center; approximate official Route 20 endpoint"
+    },
+    {
+      "id": "pisadevi",
+      "name": "Pisadevi",
+      "short": "Pisadevi",
+      "lat": 19.91381,
+      "lon": 75.38751,
+      "kind": "Transit hub",
+      "coordinate_source": "OpenStreetMap locality center; approximate official Route 34 endpoint"
+    }
+  ],
+  "bus_routes": [
+    {
+      "id": "smart-1",
+      "number": "01",
+      "name": "Railway Station - Shahgunj",
+      "from": "railway",
+      "to": "shahgunj",
+      "stops": [
+        "railway",
+        "kranti",
+        "cbs",
+        "gulmandi",
+        "shahgunj"
+      ],
+      "first": "08:20",
+      "last": "20:00",
+      "frequency_min": 30,
+      "source": "Official Smart Bus route listing; corridor drawn approximately between listed endpoints.",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-4",
+      "number": "04",
+      "name": "Railway Station - CIDCO",
+      "from": "railway",
+      "to": "cidco",
+      "stops": [
+        "railway",
+        "kranti",
+        "sevenhills",
+        "cidco"
+      ],
+      "first": "06:00",
+      "last": "20:56",
+      "frequency_min": 23,
+      "source": "Official Smart Bus route listing; corridor drawn approximately between listed endpoints.",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-2",
+      "number": "02",
+      "name": "Railway Station - Harsul Sawangi",
+      "from": "railway",
+      "to": "harsul",
+      "stops": [
+        "railway",
+        "cbs",
+        "gulmandi",
+        "university",
+        "harsul"
+      ],
+      "first": "06:45",
+      "last": "23:40",
+      "frequency_min": 25,
+      "source": "Official Smart Bus route listing; corridor drawn approximately between listed endpoints.",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-17",
+      "number": "17",
+      "name": "CIDCO - University",
+      "from": "cidco",
+      "to": "university",
+      "stops": [
+        "cidco",
+        "university"
+      ],
+      "first": "09:15",
+      "last": "18:15",
+      "frequency_min": 30,
+      "source": "Official Smart City Route 17 endpoints; corridor geometry is approximate",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-18",
+      "number": "18",
+      "name": "CIDCO - Railway Station",
+      "from": "cidco",
+      "to": "railway",
+      "stops": [
+        "cidco",
+        "railway"
+      ],
+      "first": "08:05",
+      "last": "22:25",
+      "frequency_min": 45,
+      "source": "Official Smart City Route 18 endpoints; corridor geometry is approximate",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-23",
+      "number": "23",
+      "name": "Railway Station - Chikalthana",
+      "from": "railway",
+      "to": "chikalthana",
+      "stops": [
+        "railway",
+        "chikalthana"
+      ],
+      "first": "07:36",
+      "last": "19:46",
+      "frequency_min": 46,
+      "source": "Official Smart City Route 23 endpoints; Chikalthana stop location is approximate",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-3",
+      "number": "03",
+      "name": "Harsul T Point - Railway Station",
+      "from": "harsul",
+      "to": "railway",
+      "stops": [
+        "harsul",
+        "railway"
+      ],
+      "first": "07:00",
+      "last": "19:27",
+      "frequency_min": 50,
+      "source": "Official Smart City Route 3 endpoints; mapped corridor approximate",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-15",
+      "number": "15",
+      "name": "High Court Colony - Aurangapura",
+      "from": "highcourt",
+      "to": "aurangpura",
+      "stops": [
+        "highcourt",
+        "aurangpura"
+      ],
+      "first": "07:00",
+      "last": "19:30",
+      "frequency_min": 40,
+      "source": "Official Smart City Route 15 endpoints; High Court Main Gate is an approximate anchor",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-20",
+      "number": "20",
+      "name": "Aurangapura - Bajajnagar",
+      "from": "aurangpura",
+      "to": "bajajnagar",
+      "stops": [
+        "aurangpura",
+        "bajajnagar"
+      ],
+      "first": "07:20",
+      "last": "15:10",
+      "frequency_min": 60,
+      "source": "Official Smart City Route 20 endpoints; Bajajnagar point is approximate",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-34",
+      "number": "34",
+      "name": "Pisadevi - CBS",
+      "from": "pisadevi",
+      "to": "cbs",
+      "stops": [
+        "pisadevi",
+        "cbs"
+      ],
+      "first": "06:50",
+      "last": "10:30",
+      "frequency_min": 100,
+      "source": "Official Smart City Route 34 endpoints; Pisadevi point is approximate",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    },
+    {
+      "id": "smart-35",
+      "number": "35",
+      "name": "CIDCO - CBS",
+      "from": "cidco",
+      "to": "cbs",
+      "stops": [
+        "cidco",
+        "cbs"
+      ],
+      "first": "06:10",
+      "last": "20:54",
+      "frequency_min": 18,
+      "source": "Official Smart City Route 35 endpoints; mapped corridor approximate",
+      "source_url": "https://aurangabadsmartcity.in/sb112522820"
+    }
+  ],
+  "data_note": "Place coordinates are manually reviewed against public map features and city sources. Published route endpoints/times are from the official Smart Bus website; corridor geometry is a visual estimate. Confirm current service before relying on it. Auto fares and times are estimates, not live quotes."
+}
